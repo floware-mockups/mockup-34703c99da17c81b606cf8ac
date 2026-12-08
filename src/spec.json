@@ -1,0 +1,289 @@
+{
+  "title": "Monitoraggio dei consumi energetici",
+  "description": "Controllo mensile dei consumi degli edifici pubblici, con andamento, confronti e segnalazione delle anomalie.",
+  "accent": "emerald",
+  "pages": [
+    {
+      "id": "panoramica-consumi",
+      "title": "Panoramica consumi",
+      "description": "Andamento mensile e ripartizione dei consumi energetici degli edifici gestiti dalla rete inventata Vela.",
+      "metrics": [
+        {
+          "label": "Consumo del mese",
+          "value": "18.420 kWh"
+        },
+        {
+          "label": "Variazione sul mese precedente",
+          "value": "−6,8%"
+        },
+        {
+          "label": "Edifici monitorati",
+          "value": "8"
+        },
+        {
+          "label": "Edifici sotto soglia",
+          "value": "6"
+        }
+      ],
+      "columns": [
+        "Edificio",
+        "Categoria",
+        "Consumo mensile",
+        "Esito"
+      ],
+      "rows": [
+        [
+          "Casa Lumo",
+          "Uffici",
+          "2.180 kWh",
+          "Sotto soglia"
+        ],
+        [
+          "Polo Nubi",
+          "Scuola",
+          "3.420 kWh",
+          "Sotto soglia"
+        ],
+        [
+          "Centro Vela",
+          "Cultura",
+          "1.760 kWh",
+          "Sotto soglia"
+        ],
+        [
+          "Torre Aster",
+          "Uffici",
+          "2.940 kWh",
+          "Da verificare"
+        ],
+        [
+          "Sede Brina",
+          "Servizi",
+          "1.580 kWh",
+          "Sotto soglia"
+        ],
+        [
+          "Padiglione Rugiada",
+          "Scuola",
+          "3.110 kWh",
+          "Sotto soglia"
+        ],
+        [
+          "Officina Mirto",
+          "Servizi",
+          "2.230 kWh",
+          "Sotto soglia"
+        ],
+        [
+          "Sala Corallo",
+          "Cultura",
+          "1.200 kWh",
+          "Sotto soglia"
+        ]
+      ],
+      "form": [
+        "Edificio",
+        "Categoria",
+        "Consumo mensile",
+        "Esito"
+      ]
+    },
+    {
+      "id": "andamento-mensile",
+      "title": "Andamento mensile",
+      "description": "Serie mensile inventata utile a visualizzare il grafico dei consumi complessivi e a individuare variazioni.",
+      "metrics": [
+        {
+          "label": "Media mensile",
+          "value": "19.105 kWh"
+        },
+        {
+          "label": "Picco registrato",
+          "value": "22.360 kWh"
+        },
+        {
+          "label": "Ultimo mese",
+          "value": "18.420 kWh"
+        }
+      ],
+      "columns": [
+        "Mese",
+        "Consumo totale",
+        "Variazione",
+        "Esito"
+      ],
+      "rows": [
+        [
+          "Gennaio",
+          "22.360 kWh",
+          "+8,2%",
+          "Picco"
+        ],
+        [
+          "Febbraio",
+          "21.140 kWh",
+          "−5,5%",
+          "Ordinario"
+        ],
+        [
+          "Marzo",
+          "20.870 kWh",
+          "−1,3%",
+          "Ordinario"
+        ],
+        [
+          "Aprile",
+          "19.620 kWh",
+          "−6,0%",
+          "In calo"
+        ],
+        [
+          "Maggio",
+          "18.940 kWh",
+          "−3,5%",
+          "In calo"
+        ],
+        [
+          "Giugno",
+          "20.110 kWh",
+          "+6,2%",
+          "Ordinario"
+        ],
+        [
+          "Luglio",
+          "21.480 kWh",
+          "+6,8%",
+          "In aumento"
+        ],
+        [
+          "Agosto",
+          "18.920 kWh",
+          "−11,9%",
+          "In calo"
+        ],
+        [
+          "Settembre",
+          "19.360 kWh",
+          "+2,3%",
+          "Ordinario"
+        ],
+        [
+          "Ottobre",
+          "18.780 kWh",
+          "−3,0%",
+          "In calo"
+        ],
+        [
+          "Novembre",
+          "17.960 kWh",
+          "−4,4%",
+          "In calo"
+        ],
+        [
+          "Dicembre",
+          "18.420 kWh",
+          "+2,6%",
+          "Ordinario"
+        ]
+      ],
+      "form": [
+        "Mese",
+        "Consumo totale",
+        "Variazione",
+        "Esito"
+      ]
+    },
+    {
+      "id": "edifici-monitorati",
+      "title": "Edifici monitorati",
+      "description": "Confronto dei consumi mensili per categoria, con valori sintetici per il controllo energetico.",
+      "metrics": [
+        {
+          "label": "Consumo medio per edificio",
+          "value": "2.303 kWh"
+        },
+        {
+          "label": "Categorie monitorate",
+          "value": "4"
+        },
+        {
+          "label": "Valori da verificare",
+          "value": "1"
+        }
+      ],
+      "columns": [
+        "Edificio",
+        "Categoria",
+        "Consumo mensile",
+        "Soglia",
+        "Esito"
+      ],
+      "rows": [
+        [
+          "Casa Lumo",
+          "Uffici",
+          "2.180 kWh",
+          "2.500 kWh",
+          "Sotto soglia"
+        ],
+        [
+          "Polo Nubi",
+          "Scuola",
+          "3.420 kWh",
+          "3.600 kWh",
+          "Sotto soglia"
+        ],
+        [
+          "Centro Vela",
+          "Cultura",
+          "1.760 kWh",
+          "2.000 kWh",
+          "Sotto soglia"
+        ],
+        [
+          "Torre Aster",
+          "Uffici",
+          "2.940 kWh",
+          "2.700 kWh",
+          "Da verificare"
+        ],
+        [
+          "Sede Brina",
+          "Servizi",
+          "1.580 kWh",
+          "1.900 kWh",
+          "Sotto soglia"
+        ],
+        [
+          "Padiglione Rugiada",
+          "Scuola",
+          "3.110 kWh",
+          "3.600 kWh",
+          "Sotto soglia"
+        ],
+        [
+          "Officina Mirto",
+          "Servizi",
+          "2.230 kWh",
+          "2.400 kWh",
+          "Sotto soglia"
+        ],
+        [
+          "Sala Corallo",
+          "Cultura",
+          "1.200 kWh",
+          "1.800 kWh",
+          "Sotto soglia"
+        ]
+      ],
+      "form": [
+        "Edificio",
+        "Categoria",
+        "Consumo mensile",
+        "Soglia",
+        "Esito"
+      ]
+    }
+  ],
+  "layout": "cruscotto"
+}
